@@ -1,10 +1,10 @@
-# 【亲测可用】ChatGPT 充值指南：国内怎么给自有账号开通 Plus（2026 实测版）
+# 【亲测可用】ChatGPT 充值指南：国内怎么给自己的账号开通 Plus（2026 实测版）
 
-![更新](https://img.shields.io/badge/更新-2026年10月-success) ![类型](https://img.shields.io/badge/类型-使用记录-blue) ![许可](https://img.shields.io/badge/许可-MIT-green)
+![更新](https://img.shields.io/badge/更新-2026年12月-success) ![类型](https://img.shields.io/badge/类型-使用记录-blue) ![许可](https://img.shields.io/badge/许可-MIT-green)
 
-> 这篇写的是我自己的账号怎么从 Free 一路开到 Plus 的。官网、App Store、代充三条路我都走过一遍，中间被拒付过、被自动续费坑过、也见过「付了钱但账号还是 Free」。文中官方规则都附了来源链接，个人判断都写了「我」。
+> 这篇写的是我自己的账号怎么从 Free 一路开到 Plus 的。官网、App Store、原号代充三条路我都走过一遍，中间被拒付过、被自动续费坑过、也见过「付了钱但账号还是 Free」。文中官方规则都附了来源链接，个人判断都写了「我」。
 >
-> 核验日期：2026-10-31 · 姊妹篇：[Codex 充值指南](https://github.com/cc-studi0/codex-daichong)
+> 核验日期：2026-12-03 · [网页版阅读](https://cc-studi0.github.io/chatgpt-plus-recharge-guide/) · 姊妹篇：[Codex 充值指南](https://github.com/cc-studi0/codex-daichong) · [Codex 安装教程](https://github.com/cc-studi0/codex-install-guide)
 
 <details>
 <summary><strong>📖 目录（点击展开）</strong></summary>
@@ -28,13 +28,13 @@
 
 ## 一、先说我的结论
 
-我最后留下来的是：**自有账号 + Plus + 钱包里常备一点余额**。理由很朴素 —— 账号是我的，聊天记录、项目、自定义 GPT 都在上面，换号成本比省下的那点钱高得多。
+我最后留下来的是：**充到自己的账号 + Plus + 账期记在备忘录里**。理由很朴素 —— 账号始终是我的，聊天记录、项目、自定义 GPT 都在上面，换号成本比省下的那点钱高得多。
 
 如果你只想拿一句话走：
 
 - **有能用的外币卡，且使用环境符合官方要求** → 走官网，最短路径，别绕。
 - **iPhone + 有可付款的外区 Apple ID** → App 内购，能付款就一直用。
-- **只有微信 / 支付宝** → 走代充，但**先把平台筛一遍再付钱**，筛的标准在第九节。我自己用的是 [Plus宇宙](https://www.pluscosmo.com/)（[实时套餐页](https://www.pluscosmo.com/shop)），理由写在第五节和第九节。
+- **只有微信 / 支付宝** → 走原号代充，但**先把平台筛一遍再付钱**，筛的标准在第九节。我自己用的是 [Plus宇宙](https://www.pluscosmo.com/)（[实时套餐页](https://www.pluscosmo.com/shop)），理由写在第五节和第九节。
 - **只想临时体验** → 用 Free 或 Go，别买别人的成品号，理由见第二节。
 
 ## 二、先分清：你充的到底是什么
@@ -45,7 +45,7 @@
 
 - **OpenAI API 平台余额**：开发者按用量计费，和会员是两套账单（来源：[Managing billing for ChatGPT and the API platform](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform)）；
 - **别人注册好的成品号，或多人共用的拼车号**：账号不归你，对话也可能被别人看到；
-- **单独的「Codex 会员」**：Codex 用量跟着 ChatGPT 方案走，Free 和 Go 也能用，只是功能和用量有限（来源：[Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)）。
+- **单独的「Codex 会员」**：Codex 用量跟着 ChatGPT 方案走，Free 和 Go 也能在桌面端轻量使用，只是功能和用量有限（来源：[Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)）。
 
 对号入座表：
 
@@ -54,7 +54,7 @@
 | 想用付费能力，账号还是 Free | 开通 Go / Plus / Pro 订阅 | 第三节的三条路径 |
 | 已是 Plus / Pro，只是某段时间不够用 | 官方补充用量（credits），或评估升档 | 账号内「设置 → 用量」 |
 | 用 API Key 调用模型或做自动化 | API 平台余额 | [OpenAI 开发者平台](https://platform.openai.com/) |
-| 其实只想把 Codex 用起来 | 仍是给 ChatGPT 开会员（或买 credits） | 另见 [Codex 充值指南](https://github.com/cc-studi0/codex-daichong) |
+| 其实只想把 Codex 用起来 | 仍是给 ChatGPT 开会员（或买 credits） | 另见 [Codex 充值指南](https://github.com/cc-studi0/codex-daichong) 与 [Codex 安装教程](https://github.com/cc-studi0/codex-install-guide) |
 
 我在这一步浪费过时间：一开始以为「充值」是往一个余额里打钱，后来才明白买的是**一个档位 + 一个账期**。理解错这层，后面所有的坑都会踩一遍。
 
@@ -66,9 +66,9 @@
 | --- | --- | --- | --- |
 | 官网直接订阅（chatgpt.com） | 否，通常需要国际卡 + 受支持地区 | 自己的账号 | 试了两次被拒付，放弃 |
 | App Store 内购 / 礼品卡 | 视 Apple ID 区服与余额来源而定 | 自己的账号 | 能付，但每次续费要切区 |
-| 代充（第三方为自有账号开通） | 是，多数支持人民币 | 自己的账号（正规交付） | 最后留下当常规方式 |
+| 原号代充（第三方为自己的账号开通） | 是，多数支持人民币 | 自己的账号（正规交付） | 最后留下当常规方式 |
 
-> 表里的差别只落在「付款和账号归属」这一环。会员的功能与用量由**账号的官方档位**决定，跟你从哪条路付款无关 —— 别被「某渠道的会员额度更高」这类说法骗。
+> 表里的差别只落在「付款和账号归属」这一环。会员的功能与用量由**账号的官方档位**决定，跟你从哪条路付款无关 —— 别被「某渠道的会员额度更高」这类说法骗。关于三种方式如何按自身条件挑选与验收，也可对照这份 [三条路径选择与验收说明](https://www.pluscosmo.com/blog/chatgpt-plus-purchase-guide)。
 
 **为什么我不推荐共享账号 / 拼车 / 成品号**
 
@@ -92,31 +92,33 @@
 
 | 档位 | 官方月费 | 我什么时候会选它 |
 | --- | --- | --- |
-| Go | $8（美国标价；部分地区为本地化定价） | 轻量使用；不含 Codex Cloud |
-| Plus | $20 | **多数个人用户的日常主力，也是我一直在用的** |
-| Pro 100 | $100 | Plus 的用量反复卡住交付，先试这一档 |
-| Pro 200 | $200 | 用量多于 Pro 100；2026-10 官方已撤销此前公告的用量下调 |
-| Pro 500 | $500 | 三档中用量最高；唯一包含 Ultrafast 的个人方案 |
+| Go | $8（美国标价；部分地区为本地化定价） | 轻量使用；暂不含 GPT-6.2 与 Codex Cloud |
+| Plus | $20 | **多数个人用户的日常主力，也是我一直在用的**（含 GPT-6.2 Astra / Sol 与完整 Codex 入口） |
+| Pro 100 | $100 | Plus 的共享额度池反复卡住交付，先试这一档；无 5 小时短窗口 |
+| Pro 200 | $200 | 用量多于 Pro 100；2026-10 官方已撤销降额，2026-11 起支持 GPT-6.2 Sol（Codex）开启 Ultrafast |
+| Pro 500 | $500 | 三档中用量最高；支持 GPT-6.2 Astra 与 Sol 全线 Ultrafast |
 
-来源：[What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)、[About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)、[Introducing ChatGPT Go](https://openai.com/index/introducing-chatgpt-go/)、[What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)、[Codex Pricing](https://learn.chatgpt.com/docs/pricing)。
+来源：[What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)、[About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)、[What's New — GPT-6.2 Astra & Sol](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)、[Understanding ChatGPT and Codex usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)、[Introducing ChatGPT Go](https://openai.com/index/introducing-chatgpt-go/)、[What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)、[Codex Pricing](https://learn.chatgpt.com/docs/pricing)。
 
 几个容易忽略的官方口径，也是我核对时反复确认过的：
 
+- **2026 年 12 月统一 Token 共享池**：12 月起，Plus、Pro 和 Business 套餐里的 ChatGPT（高阶推理模型、Work 与代理任务）与 Codex 合并进同一个按 Token 计量的共享额度池；**日常轻度问答用的 Instant 即时聊天豁免，不消耗这份共享池**，统一在「设置 → 用量」查看剩余与重置时间。
+- **GPT-6.2 推送范围**：2026 年 11 月上线的 GPT-6.2 Astra / Sol 面向 Plus、Pro、Business 等付费档位，Free 和 Go 暂未包含；旧版 GPT-5.6 Sol 定于 2026 年 12 月 23 日退役。
 - Go、Plus、Pro **只能按月付**，官方不支持年付或预付多个月。看到「年付立省」，先问清楚那是谁在垫钱、周期怎么算。
 - **会员不含 API 额度**，一次都没有例外。
 - 在哪买在哪退：官网订阅在 ChatGPT 设置里取消，App Store 订阅在 Apple 那边取消。卸载 App 不等于取消订阅。
-- 各档位之间的用量差距，官方**没有**给出相对 Plus 的固定倍数；商家标的「5X / 10X / 25X」不是官方口径。
+- 各档位之间的用量差距，官方说明页**没有**给出永久固定倍数；实际配额和消耗节奏以账号内用量页为准。
 - 人民币实付因渠道而异（汇率、手续费、礼品卡溢价、平台标价都不同），**以付款当次的结算页为准**。
 
 ## 五、代充四步：我的实际操作
 
-代充的核心就一句话：你用人民币付款，由平台为**你自己的** ChatGPT 账号开通或续费对应方案。正规交付一般只要临时会话凭据（Session），不需要密码。
+原号代充的核心就一句话：你用人民币付款，由平台为**你自己的** ChatGPT 账号开通或续费对应方案。正规交付一般只要临时会话凭据（Session），不需要密码。
 
 下面是我在 [Plus宇宙](https://www.pluscosmo.com/) 走的流程（[套餐页](https://www.pluscosmo.com/shop) 写明当期档位与价格，[图文教程](https://www.pluscosmo.com/guide) 有逐步截图）：
 
 ### 步骤 1：选档
 
-先想清楚要 Go、Plus 还是 Pro，再到平台套餐页核对周期和当日价格。
+先想清楚要 Go、Plus 还是 Pro，再到平台套餐页核对周期和当日价格（只看 Plus 的话可直接核对 [Plus 套餐说明](https://www.pluscosmo.com/shop/chatgpt-plus)）。
 
 我固定先做一件事：**截下自己账号的订阅页**，记下当前档位和到期日。账号里已经有订阅（官网 / Apple / Google Play）时，先问清平台怎么衔接，避免两份订阅同时计费 —— 这是我第一次续费时白付一个月换来的教训。
 
@@ -132,14 +134,15 @@
 
 用微信或支付宝在**平台生成的订单里**付款，保留订单号。不要按「客服私聊」的要求转账到个人账户。
 
-我付完会立刻截一张：订单号 + 金额 + 时间。这三样在验收和售后时都用得上。
+我付完会立刻截一张：订单号 + 金额 + 时间。这三样在免登录查单、验收、申请电子发票和售后时都用得上。
 
 ### 步骤 4：验收
 
-用**同一个**账号登录官方 ChatGPT，到 **设置 → 账户** 核对两件事：
+用**同一个**账号登录官方 ChatGPT，到 **设置 → 账户** 与 **设置 → 用量** 核对三件事：
 
 1. 方案名称（Go / Plus / Pro 及 Pro 档位）是否正确；
-2. 有效期 / 下次扣费日是否合理。
+2. 有效期 / 下次扣费日是否合理；
+3. 模型列表（如 GPT-6.2 Sol / Astra）与用量页面是否已刷新为对应档位。
 
 **只认账号内显示，不凭「能聊天了」或订单状态单独判断。** 如果仍显示 Free，先确认是不是登错了号，尤其是用 Apple「隐藏邮件地址」登录的情况（来源：[What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) 的 "Charged but still on Free plan" 一节）。
 
@@ -149,19 +152,19 @@
 
 什么时候 Plus 就够：
 
-- 每天写作、办公、学习、轻度编程，Free / Go 明显不够用；
-- 需要进阶模型、Codex、深度研究，但还没到整天顶格跑；
+- 每天写作、办公、学习、轻中度编程，Free / Go 明显不够用；
+- 需要 GPT-6.2、Codex、深度研究，但还没到整天顶格跑；
 - 一个人用，不需要多席位和团队后台。
 
 什么时候才看 Pro：
 
-- Plus 的用量**反复**卡住真正要交付的工作（不是偶发失败一次）；
+- Plus 的共享额度池**反复**卡住真正要交付的工作（把日常问答留在 Instant、常规任务用 Sol 后依然频繁触限）；
 - 长时间重度跑 Codex 或深度研究，用了 credits 补量之后仍然不够；
 - 你已经连续记了两三周用量，能拿出「同一层窗口反复撞」的证据。
 
 这里我要强调一个反直觉的点：**Plus 触限后可以先买 credits，不必先升档。** 升档是长期成本，credits 是一次性补量；把这两件事搞混，一年多花的钱足够再买几个月 Plus。
 
-Codex 的用量细节和速度倍率，见本仓 [docs/codex.md](docs/codex.md) 与姊妹篇 [Codex 充值指南](https://github.com/cc-studi0/codex-daichong)。
+Codex 的用量细节、12 月统一 Token 池与速度倍率，见本仓 [docs/codex.md](docs/codex.md) 与姊妹篇 [Codex 充值指南](https://github.com/cc-studi0/codex-daichong)。
 
 ## 七、我怎么算这笔账
 
@@ -174,7 +177,7 @@ Codex 的用量细节和速度倍率，见本仓 [docs/codex.md](docs/codex.md) 
 | 续费可控性 | 会不会在我不知道的时候自动扣款 | 高 |
 | 单月价格 | 重要，但排在上面三项之后 | 中 |
 
-按这个权重，官网（有卡的话）最优，App 内购次之，代充第三 —— 但代充是唯一不需要外币卡就能办成的，所以它排第三不等于它差，而是**它的质量取决于你选哪一家**。
+按这个权重，官网（有卡的话）最优，App 内购次之，原号代充第三 —— 但代充是唯一不需要外币卡就能办成的，所以它排第三不等于它差，而是**它的质量取决于你选哪一家**。
 
 ## 八、避坑清单
 
@@ -183,9 +186,9 @@ Codex 的用量细节和速度倍率，见本仓 [docs/codex.md](docs/codex.md) 
 - 🚫 要求转账到个人账户、绕过站内订单的「内部渠道」→ 不要付。
 - 🚫 会员还在有效期内，又重复买**同档**订阅 → 可能两处同时计费。先关原渠道自动续费，再下单。
 - 🚫 为了 API 余额去买会员 → 两套账单，互不抵扣。
-- 🚫 把成品号 / 拼车当成「ChatGPT 充值」→ 账号不归你，也不是给自有账号开通。
+- 🚫 把成品号 / 拼车当成「ChatGPT 充值」→ 账号不归你，也不是充到自己的账号。
 - 🚫 价格明显离谱却承诺「必不封号」「官方一样」→ 当营销话术看，不要当保证。
-- 🚫 去找「黑卡 / 白卡 / 某卡商出卡」这类操作；礼品卡失败时，换正规代充或换支付方式就行。
+- 🚫 去找「黑卡 / 白卡 / 某卡商出卡」这类操作；礼品卡失败时，换正规原号代充或换支付方式就行。
 - ✅ 验收只在官方账号内做；售后时保留订单号和脱敏截图。
 
 ## 九、挑平台时我实际在看什么
@@ -201,7 +204,7 @@ Codex 的用量细节和速度倍率，见本仓 [docs/codex.md](docs/codex.md) 
 **价格与交付**
 
 4. 价格明码标出，并写清周期（1 个月 / 按官方账期）。
-5. 写清交付物：给你**自己的账号**开会员，而不是给你一个新号。
+5. 写清交付物：充到**你自己的账号**，而不是给你一个新号。
 6. 写清已有订阅时怎么衔接，不默认「会自动叠加」。
 7. 不承诺官方都做不到的事（例如「锁定永久旧额度」「绝不封号」）。
 
@@ -213,7 +216,7 @@ Codex 的用量细节和速度倍率，见本仓 [docs/codex.md](docs/codex.md) 
 
 能开发票、页面好看、价格低，都不能单独证明靠谱。更有用的信号是：**要的凭据最少、规则写在页面上、出了问题能凭订单号找到人。**
 
-按这十条过完，我自己留下来的是 [Plus宇宙](https://www.pluscosmo.com/)：下单在站内的 HTTPS 订单页完成，不要密码、验证码和恢复码；订单号和状态随时能查；续费前可以拿订单号回账号页核对到期日，衔接不清楚时直接问客服。价格随汇率浮动，[套餐页](https://www.pluscosmo.com/shop) 当日显示的价格就是你要付的金额。
+按这十条过完，我自己留下来的是 [Plus宇宙](https://www.pluscosmo.com/)：下单在站内的 HTTPS 订单页完成，不要密码、验证码和恢复码；标有自动充值的套餐 24 小时系统处理（人工档位 9:00–23:00），订单号免登录随时能查；提供 30 天订阅质保，需要报销也能申请或补开电子发票；续费前可以拿订单号回账号页核对到期日，衔接不清楚时直接问客服。价格随汇率浮动，[套餐页](https://www.pluscosmo.com/shop) 当日显示的价格就是你要付的金额。
 
 ## 十、附录：付款后最常见的 10 个问题，按这个顺序查
 
@@ -262,31 +265,31 @@ Codex 的用量细节和速度倍率，见本仓 [docs/codex.md](docs/codex.md) 
 ## 十一、常见问题 FAQ
 
 **Q1：ChatGPT 充值和 ChatGPT 代充有什么区别？**
-在中文搜索里基本是同一个需求：用人民币（或借助第三方）给账号开通或续费会员。真正要区分的是**交付方式** —— 开在你自己的账号上，还是卖你一个别人的号。前者才是这篇说的充值 / 代充。
+在中文搜索里基本是同一个需求：用人民币（或借助第三方）给账号开通或续费会员。真正要区分的是**交付方式** —— 原号直充到你自己的账号上，还是卖你一个别人的号。前者才是这篇说的充值 / 原号代充。
 
 **Q2：Plus 购买和充值是一回事吗？**
-对个人用户通常是：买 Plus 就是给账号开通 Plus 订阅，区别只在付款路径（官网、App Store、代充）。
+对个人用户通常是：买 Plus 就是给自己的账号开通 Plus 订阅，区别只在付款路径（官网、App Store、原号代充）。
 
 **Q3：代充会不会封号？**
-没有人能替官方保证不封号。能做的只有三件事：只选订单可查、不碰密码的渠道；遵守使用条款和支持地区规则；不给密码。凡是承诺「零风险 / 必不封号 / 官方认可」的，反而要警惕。
+没有人能替官方保证不封号。能做的只有三件事：只选订单可查、不碰密码的原号渠道；遵守使用条款和支持地区规则；不给密码。凡是承诺「零风险 / 必不封号 / 官方认可」的，反而要警惕。
 
 **Q4：会员里含 API 余额吗？**
 不含。会员和 API 是两套独立计费，需要 API 就去开发者平台充值（来源：[What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)）。
 
 **Q5：和「Codex 充值」是什么关系？**
-Codex 的用量跟着 ChatGPT 方案走，所以很多「Codex 充值」需求，本质上还是给 ChatGPT 开 Plus / Pro，或者买 credits。详见 [Codex 充值指南](https://github.com/cc-studi0/codex-daichong)。
+Codex 的用量跟着 ChatGPT 方案走（2026 年 12 月起高阶对话与 Codex 统一合并为按 Token 计量的共享池），所以很多「Codex 充值」需求，本质上还是给 ChatGPT 开 Plus / Pro，或者买 credits。详见 [Codex 充值指南](https://github.com/cc-studi0/codex-daichong)。
 
 **Q6：付完钱怎么验收才算到账？**
-登录同一个账号，看官方账户页的**方案名称和有效期**。能发消息、能看到某个模型，都不能单独证明已到账。App 端显示异常时，可以试「恢复购买」（仅适用于应用商店订阅）。
+登录同一个账号，看官方账户页的**方案名称和有效期**，再看「设置 → 用量」。能发消息、能看到某个模型，都不能单独证明已到账。App 端显示异常时，可以试「恢复购买」（仅适用于应用商店订阅）。
 
 **Q7：已经是 Plus，还能再买一个月叠加吗？**
 不要默认能叠加。官方不支持预付多个月。先查清当前订阅从哪里付、什么时候到期、有没有自动续费，再问清平台怎么衔接。
 
 **Q8：官网能不能直接用微信 / 支付宝？**
-官网可用支付方式因国家而异（来源：[What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go) 里关于 Multi-currency billing 的说明）。中国大陆不在官方支持地区内，国内用户一般无法直接用微信 / 支付宝在官网订阅；没有海外支付方式时，常见选择是外区 App Store 或人民币代充。
+官网可用支付方式因国家而异（来源：[What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go) 里关于 Multi-currency billing 的说明）。中国大陆不在官方支持地区内，国内用户一般无法直接用微信 / 支付宝在官网订阅；没有海外支付方式时，常见选择是外区 App Store 或人民币原号代充。
 
 **Q9：用哪家代充比较稳？**
-我自己用 [Plus宇宙](https://www.pluscosmo.com/)。判断标准还是第九节那十条：凭据只要 Session、订单可查、规则写在页面上、售后凭订单号能找到人。你可以拿同样的问题去问别家，谁答得清就用谁。
+我自己用 [Plus宇宙](https://www.pluscosmo.com/)。判断标准还是第九节那十条：凭据只要 Session、原号直充、自动充值档位 24 小时可处理、订单免登录可查、30 天质保且可开发票。你可以拿同样的问题去问别家，谁答得清就用谁。
 
 **Q10：想省事，最省事的做法是什么？**
 先把账号、订阅来源、到期日写在一条备忘录里，再决定从哪买。省事的关键不是「哪家最快」，而是**你清楚自己现在有什么、下次什么时候到期**。这一点做到了，三条路径都不会踩坑。
@@ -297,3 +300,7 @@ Codex 的用量跟着 ChatGPT 方案走，所以很多「Codex 充值」需求�
 - 第三方充值平台都不是 OpenAI 的官方渠道，OpenAI 不为任何第三方背书。使用前请自行评估风险，并遵守 [OpenAI 使用条款](https://openai.com/policies/terms-of-use)与所在地法律法规。
 - 下单金额以各平台结算页当日显示为准。
 - 本仓库采用 [MIT](LICENSE) 许可，转载请注明出处。
+
+---
+
+*📅 最后核验：2026-12-03 · 官方页面若已变化，以官方为准。*
