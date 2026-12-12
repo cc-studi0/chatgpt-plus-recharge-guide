@@ -3,3 +3,4 @@ description: "ChatGPT 充值与原号代充实测指南（2026-12）：官网、
 lang: zh-CN
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
