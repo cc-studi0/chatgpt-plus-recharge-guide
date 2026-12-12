@@ -6,7 +6,7 @@
 >
 > 核验日期：2026-12-03 · [网页版阅读](https://cc-studi0.github.io/chatgpt-plus-recharge-guide/) · 姊妹篇：[Codex 充值指南](https://github.com/cc-studi0/codex-daichong) · [Codex 安装教程](https://github.com/cc-studi0/codex-install-guide)
 
-<details>
+<details markdown="block">
 <summary><strong>📖 目录（点击展开）</strong></summary>
 
 - [一、先说我的结论](#一先说我的结论)
